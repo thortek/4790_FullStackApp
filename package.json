@@ -35,7 +35,7 @@
 		"daisyui": "^2.38.1",
 		"isomorphic-unfetch": "^4.0.2",
 		"node-fetch": "^3.3.0",
-		"sanitize-html": "^2.7.2",
+		"sanitize-html": "^2.18.1",
 		"svelte-chartjs": "^3.0.1",
 		"svelte-preprocess": "^5.0.0"
 	}
