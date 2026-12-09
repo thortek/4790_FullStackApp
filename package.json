@@ -29,8 +29,8 @@
 	"type": "module",
 	"dependencies": {
 		"@faker-js/faker": "^7.4.0",
-		"aws-amplify": "^5.0.16",
-		"aws-crt": "^1.15.9",
+		"aws-amplify": "^5.3.42",
+		"aws-crt": "^1.33.5",
 		"chart.js": "^3.9.1",
 		"daisyui": "^2.38.1",
 		"isomorphic-unfetch": "^4.0.2",
